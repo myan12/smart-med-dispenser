@@ -1,0 +1,9 @@
+# Files the dispenser writes while it runs (medicines, dose history, test results)
+schedule.json
+dose_log.json
+device_state.json
+servo_state.json
+*.tmp
+cycle_test_*.csv
+sounds/default_*.wav
+__pycache__/
